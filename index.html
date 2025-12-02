@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="МБОУ «Средняя общеобразовательная школа №1» с. Ростовка, Омская область — официальная информационная карточка">
+    <title>МБОУ «СОШ №1» с. Ростовка | Официальный сайт</title>
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="МБОУ «СОШ №1» с. Ростовка">
+    <meta property="og:description" content="Современная школа с традициями с 1982 года">
+    <meta property="og:image" content="https://sh1-rostovka-r52.gosweb.gosuslugi.ru/images/logo.png">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Slab:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #004a99;
+            --primary-dark: #003366;
+            --accent: #28a745;
+            --success: #28a745;
+            --text: #2d2d2d;
+            --light: #f8f9fa;
+            --gray: #6c757d;
+            --border: #e9ecef;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth;}
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.7;
+            color: var(--text);
+            scroll-behavior: smooth;
+            background: #fff;
+        }
+
+        /* Герой-секция */
+        .hero {
+            background: linear-gradient(rgba(7, 243, 255, 0.151), rgba(38, 78, 198, 0.9)), url('background.jpg') center/cover no-repeat;
+            color: white;
+            padding: 140px 20px 100px;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(45deg, rgba(255,107,53,0.2), transparent);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .logo-large {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 6px solid rgb(14, 97, 35);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 {
+            font-family: 'Roboto Slab', serif;
+            font-size: 3.2rem;
+            margin-bottom: 1rem;
+            text-shadow: 0 3px 10px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 1.4rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 0.6rem 1.4rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin: 0 0.5rem 1rem;
+        }
+
+        /* Навигация */
+        .nav {
+            background: white;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+
+        .nav-links a {
+            margin-left: 2rem;
+            color: var(--primary-dark);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        /* Контейнер */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Секции */
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-family: 'Roboto Slab', serif;
+            font-size: 2.5rem;
+            color: var(--primary-dark);
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            width: 100px;
+            height: 4px;
+            background: var(--accent);
+            display: block;
+            margin: 1rem auto;
+            border-radius: 2px;
+        }
+
+        /* Карточки информации */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .info-card {
+            background: white;
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            border: 1px solid var(--border);
+            transition: all 0.4s ease;
+        }
+
+        .info-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        .info-card h3 {
+            color: var(--primary);
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .info-card h3::before {
+            content: '';
+            width: 40px;
+            height: 40px;
+            background: var(--accent);
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        /* Преимущества */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature {
+            text-align: center;
+            padding: 2rem 1.5rem;
+            background: var(--light);
+            border-radius: 16px;
+        }
+
+        .feature-icon {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--accent);
+        }
+
+        /* Галерея */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            transition: transform 0.4s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Футер */
+        footer {
+            background: var(--primary-dark);
+            color: white;
+            padding: 4rem 0 2rem;
+            margin-top: 6rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-links h4 {
+            color: var(--light);
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+        }
+
+        .footer-links a {
+            color: #ccc;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.8rem;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: #aaa;
+            font-size: 0.95rem;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .hero p { font-size: 1.2rem; }
+            .nav-links { display: none; }
+            .section-title { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Герой -->
+    <section class="hero">
+        <div class="hero-content">
+            <img src="logo.jpg" alt="Логотип школы" class="logo-large">
+            <h1>МБОУ «СОШ №1» п. Ростовка</h1>
+            <p>Муниципальное бюджетное общеобразовательное учреждение<br>«Средняя общеобразовательная школа №1»</p>
+            <div>
+                <span class="badge">С 1982 года</span>
+                <span class="badge">498 обучающихся</span>
+                <span class="badge">Высокие результаты ЕГЭ</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Навигация -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div></div>
+            <div class="nav-links">
+                <a href="#about">О школе</a>
+                <a href="#education">Образование</a>
+                <a href="#contacts">Контакты</a>
+                <a href="#gallery">Галерея</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <!-- О школе -->
+        <section id="about">
+            <h2 class="section-title">О нашей школе</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>История и традиции</h3>
+                    <p>Школа основана в 1982 году. За почти 90 лет выпустила тысячи успешных выпускников, среди которых — учёные, врачи, военные, предприниматели. Мы сохраняем лучшие традиции и внедряем современные технологии обучения.</p>
+                </div>
+                <div class="info-card">
+                    <h3>Современное оснащение</h3>
+                    <p>Интерактивные доски во всех классах • Кабинеты физики, химии, биологии с новым оборудованием • Компьютерный класс • Спортивный зал • Библиотека с фондом более 5 000 книг</p>
+                </div>
+                <div class="info-card">
+                    <h3>Внеурочная деятельность</h3>
+                    <p>Более 10 кружков и секций: робототехника, я блогер, спортивные секции, волонтёрское движение, щахматы и др</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Преимущества -->
+        <section id="features" style="background: var(--light);">
+            <h2 class="section-title">Почему выбирают нас</h2>
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">🎓</div>
+                    <h3>100% поступление в вузы</h3>
+                    <p>За последние 5 лет все выпускники успешно поступили в высшие учебные заведения</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🏆</div>
+                    <h3>Победы в олимпиадах</h3>
+                    <p>Ежегодно призёры и победители регионального этапа Всероссийской олимпиады школьников</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🌟</div>
+                    <h3>Квалифицированные педагоги</h3>
+                    <p>90% учителей — высшая и первая квалификационная категория</p>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- Образование и контакты -->
+        <section id="education">
+            <h2 class="section-title">Образование и контакты</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>Образовательная программа</h3>
+                    <ul style="margin-left: 1.5rem; line-height: 2;">
+                        <li>Начальное общее образование<br> (1–4 кл.)</li>
+                        <li>Основное общее образование<br> (5–9 кл.)</li>
+                        <li>Среднее общее образование<br> (10–11 кл.)</li>
+                        <li>Профильное обучение: универсальный профиль</li>
+                        <li>Дополнительное образование<br> — бесплатно</li>
+                    </ul>
+                </div>
+
+                <div class="info-card">
+                    <h3>Контактная информация</h3>
+                    <p><strong>Адрес:</strong> 644527, Омская область, Омский район, п. Ростовка, 4</p>
+                    <p><strong>Телефоны:</strong><br>
+                       <a href="tel:+73812961461">+7 (3812) 961-461</a> — директор
+                    </p>
+                    <br>
+                    <p><strong>E-mail:</strong> <a href="mailto:sibschooln1@mail.ru">sibschooln1@mail.ru</a></p>
+                    <p><strong>Директор:</strong> Стоянова Елена Анатольевна</p>
+                    <br>
+                    <a href="https://yandex.com/maps/-/CLcLvOP3" target="_blank" style="background:var(--accent); color:white; padding:12px 24px; border-radius:50px; text-decoration:none; display:inline-block;">Показать на карте</a>
+                </div>
+
+                <div class="info-card">
+                    <h3>Документы</h3>
+                    <ul style="margin-left: 1.5rem; line-height: 2;">
+                        <li><a href="https://sh1-rostovka-r52.gosweb.gosuslugi.ru/roditelyam-i-uchenikam/uslugi-i-servisy/" target="_blank">Услуги и сервисы</a></li>
+                        <li><a href="https://sh1-rostovka-r52.gosweb.gosuslugi.ru/svedeniya-ob-obrazovatelnoy-organizatsii/" target="_blank">Сведения об образовательной организации</a></li>
+                        <li><a href="https://sh1-rostovka-r52.gosweb.gosuslugi.ru/roditelyam-i-uchenikam/novosti/" target="_blank">Новости</a></li>
+                        <li><a href="https://sh1-rostovka-r52.gosweb.gosuslugi.ru/roditelyam-i-uchenikam/poleznaya-informatsiya/" target="_blank">Полезная информация</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Галерея -->
+        <section id="gallery" style="background: var(--light);">
+            <h2 class="section-title">Школа в фотографиях</h2>
+            <div class="gallery">
+                <img src="4.jpg" alt="Здание школы">
+                <img src="1.jpg" alt="Учебный процесс">
+                <img src="2.jpg" alt="Спортивный зал">
+                <img src="3.jpg" alt="Праздник в школе">
+                <img src="5.jpg" alt="Спорт в школе">
+                <img src="6.jpg" alt="Уроки в школе">
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Футер -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>МБОУ «СОШ №1» п. Ростовка, 4</h4>
+                    <p>Работаем для будущего ваших детей с 1982 года</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Быстрые ссылки</h4>
+                    <a href="#about">О школе</a>
+                    <a href="#education">Образование</a>
+                    <a href="https://sh1-rostovka-r52.gosweb.gosuslugi.ru/" target="_blank">Полный сайт школы</a>
+                    <a href="https://sh1-rostovka-r52.gosweb.gosuslugi.ru/policy/">Политика конфиденциальности</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Контакты</h4>
+                    <p>п. Ростовка<br>Омская область, 644527</p>
+                    <p>Тел: +7 (3812) 961-353</p>
+                    <p>E-mail: <a href="mailto:sibschooln1@mail.ru">sibschooln1@mail.ru</a></p>
+                </div>
+            </div>
+            <div class="copyright">
+                © 2025 МБОУ «Средняя общеобразовательная школа №1» п. Ростовка.<br>
+                Современная информационная карточка школы.<br>Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
